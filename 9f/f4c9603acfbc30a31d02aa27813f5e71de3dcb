@@ -1,0 +1,14 @@
+README.md
+  h_a1f69cbb89e39c 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "9ff4c9603acfbc30a31d02aa27813f5e71de3dcb",
+  "prompts": {},
+  "humans": {
+    "h_a1f69cbb89e39c": {
+      "author": "Aniket Kadam <aniket.kadam@coupa.com>"
+    }
+  }
+}
